@@ -2,7 +2,7 @@ import { Plugin } from "@opencode/plugin"
 import { readState, isUp, startShim, stopShim, stopShimSync } from "./control.js"
 
 export default Plugin.define({
-  id: "start-shim",
+  id: "opencode-router-shim",
   async setup() {
     const state = await readState()
     if (await isUp()) await stopShim()

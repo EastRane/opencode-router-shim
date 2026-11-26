@@ -8,7 +8,7 @@ const RED = "#f87171"
 const MUTED = "#8a8a8a"
 
 export default Plugin.define({
-  id: "start-shim.tui",
+  id: "opencode-router-shim.tui",
   setup(ctx) {
     const toast = (message: string, variant: any = "info") => ctx.ui.toast.show({ message, variant })
     const errorText = (cause: unknown) => (cause instanceof Error ? cause.message : String(cause))
